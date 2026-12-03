@@ -177,3 +177,104 @@ let firstLetter = youths.map(youth => {
     return youth[0]
 })
 console.log(firstLetter)
+
+
+// FILTER: 
+// array.filter((element) => {
+//     return condition 
+// })
+
+// let figures = [1,2,3,4,5,6,7,8]
+// let evenFigures = figures.filter((fig) => {
+//     return fig % 2 == 0
+// })
+// console.log(evenFigures)
+ 
+
+let figures = [10,15, 20, 25, 30, 35]
+let greaterNumber = figures.filter((fig) => {
+    return fig >= 20
+})
+console.log(greaterNumber)
+
+let users = [
+   { name: "Tolu", age: 24, isMarried: false },
+   { name: "Femi", age: 18, isMarried: true },
+   { name: "Titi", age: 56, isMarried: true },
+   { name: "Tope", age: 10, isMarried: false },
+]
+let adults = users.filter((user) => {
+    return user.age >= 18
+})
+console.log(adults)
+
+let married = users.filter((user) => {
+    return user.isMarried
+})
+console.log(married)
+
+let firstLetterT = users.filter((user) => {
+    return user.name.startsWith("T")
+})
+console.log(firstLetterT)
+
+// REDUCE METHOD: to reduce an array to a single value
+// array.reduce((accumulator, currentValue) => {
+//     return accumulator + currentValue;
+// }, initialValue);
+let nums = [10, 20, 30, 40, 50]
+let total = nums.reduce((acc, num) => {
+    return acc + num;
+}, 0 )
+console.log(total)
+
+let digits = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+let sumOfEvenNumbers = digits.reduce((acc, digit) => {
+    if (digit % 2 == 0) {
+        return acc + digit;
+    }
+    return acc 
+}, 0);
+console.log(sumOfEvenNumbers)
+
+let cart = [
+    {item: "Orange", price: 5000},
+    {item: "Watermelon", price: 6000},
+    {item: "Banana", price: 1000},
+    {item: "Apple", price: 8000},
+]
+
+let cartTotal = cart.reduce((acc, product) => {
+    return acc + product.price;
+}, 0)
+console.log(`N${cartTotal}`)
+
+// FIND: to find something
+let scores = [ 56, 40, 98, 46, 67]
+let passMark = scores.find((score) => {
+    return score > 60;
+})
+console.log(passMark)
+
+let surnames = ["Grey", "Jay", "Jamal", "wrenleigh", "Ayomitide"]
+let doe = surnames.filter((surname) => {
+    return surname.startsWith("J")
+})
+console.log(doe)
+
+let length = surnames.find((surname) => {
+    return surname.length > 5
+})
+console.log(length)
+
+let learners = [
+    { name: "John", score: 35 },
+    { name: "Mary", score: 45 },
+    { name: "Peter", score: 75 },
+    { name: "James", score: 90 }
+];
+// Find the first student whose score is 50 or above.
+let studentScore = learners.find((learner) => {
+    return learner.score >= 50
+})
+console.log(studentScore)

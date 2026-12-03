@@ -76,7 +76,7 @@ while (w < 15) {
 let v = 1;
 let sum = 0;
 
-whvle (v <= 10) {
+while (v <= 10) {
     sum += v;
     v++;
 }
